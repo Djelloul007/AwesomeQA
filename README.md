@@ -47,6 +47,7 @@ A collection of awesome software, libraries, documents, books, resources and coo
 -  karate            https://github.com/intuit/karate  
 -  Pact              https://docs.pact.io/   
 -  Postman           https://www.getpostman.com/  
+-  BitDive           https://bitdive.io/
 
 # Best Security Test Tools
 -  OWASP Zed Attack Proxy  https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project  
