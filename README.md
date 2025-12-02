@@ -4,7 +4,8 @@ A collection of awesome software, libraries, documents, books, resources and coo
 
 
 # Best QA Software Testing Links
--  https://www.guru99.com/  
+-  https://www.guru99.com/
+-  https://keploy.io
 -  https://www.softwaretestinghelp.com/   
 -  https://www.joecolantonio.com/  
 -  https://www.swtestacademy.com/  
@@ -43,6 +44,7 @@ A collection of awesome software, libraries, documents, books, resources and coo
 
 # Best Rest API Test Tools
 -  Serenity BDD      https://github.com/serenity-bdd/serenity-rest-starter
+-  Keploy OSS           https://github.com/keploy/keploy
 -  Rest Assured      http://rest-assured.io/
 -  karate            https://github.com/intuit/karate  
 -  Pact              https://docs.pact.io/   
@@ -103,6 +105,7 @@ A collection of awesome software, libraries, documents, books, resources and coo
 # Best Projects on Github
 - https://github.com/Netflix
 - https://github.com/zalando
+- https://github.com/keploy
 - https://github.com/SAP
 - https://github.com/microsoft
 - https://github.com/facebook
