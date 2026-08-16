@@ -28,6 +28,7 @@ A collection of awesome software, libraries, documents, books, resources and coo
 -  White             https://teststackwhite.readthedocs.io  
 -  Sikulix           http://sikulix.com/
 -  citrus            https://citrusframework.org/
+-  Agent QA          https://github.com/vostride/agent-qa
 
 # BEST Mobile UI Automation Testing Tools 
 -  Appium            https://appium.io/
@@ -129,6 +130,5 @@ A collection of awesome software, libraries, documents, books, resources and coo
 - https://martinfowler.com/  
 - https://blog.cleancoder.com/  
 - https://github.com/abiodunjames/Awesome-Clean-Code-Resources
-
 
 
